@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Track complaints | CleanCity</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">CC</span><span>CleanCity<small>Community reporting</small></span></a><nav><a href="index.html">Home</a><a href="report.html">Report an issue</a><a class="active" href="track.html">Track complaint</a><a href="dashboard.html">Staff portal</a></nav><a class="button button-dark top-cta" href="report.html">＋ New report</a></header>
+<main class="page-wrap">
+  <div class="page-intro"><div><div class="eyebrow">CITIZEN PORTAL / TRACKING</div><h1>Every report has a <em>story.</em></h1><p>Check the latest status, assignment and response for your community reports.</p></div><a class="button button-primary" href="report.html">＋ New report</a></div>
+  <div class="filter-bar"><div><strong>Your reports</strong><span id="track-count" class="count-pill">0</span></div><select id="track-filter" aria-label="Filter complaints"><option value="All">All statuses</option><option>Submitted</option><option>Under Review</option><option>Assigned</option><option>In Progress</option><option>Resolved</option><option>Rejected</option><option>Reopened</option></select></div>
+  <div id="complaint-list" class="complaint-list"></div>
+  <div id="empty-state" class="empty-state hidden"><span class="empty-icon">▤</span><h2>No reports yet</h2><p>When you submit a garbage report, you can track its progress here.</p><a class="button button-primary" href="report.html">Create your first report ↗</a></div>
+</main>
+<footer class="footer"><a class="brand" href="index.html"><span class="brand-mark">CC</span><span>CleanCity<small>Community reporting</small></span></a><span>Community-led. Cleaner by design.</span><span>Frontend prototype</span></footer><script src="app.js"></script>
+</body></html>

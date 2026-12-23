@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Report an issue | CleanCity</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">CC</span><span>CleanCity<small>Community reporting</small></span></a><nav><a href="index.html">Home</a><a class="active" href="report.html">Report an issue</a><a href="track.html">Track complaint</a><a href="dashboard.html">Staff portal</a></nav><a class="button button-dark top-cta" href="track.html">Track report</a></header>
+<main class="page-wrap">
+  <div class="page-intro"><div><div class="eyebrow">CITIZEN PORTAL / NEW REPORT</div><h1>Report a <em>garbage issue.</em></h1><p>Share what you saw. Add a photo and location so the responsible team can find it.</p></div><div class="privacy-note">▣ <span><strong>Your report, your impact</strong><small>Only share photos of the issue. Avoid capturing faces or private details.</small></span></div></div>
+  <form id="report-form" class="form-layout">
+    <section class="form-card">
+      <div class="card-title"><span class="number-chip">01</span><div><h2>What did you find?</h2><p>Tell us a little about the issue.</p></div></div>
+      <label for="category">Issue category <span class="required">*</span></label>
+      <select id="category" name="category" required><option value="">Select a category</option><option>Illegal dumping</option><option>Overflowing public bin</option><option>Roadside garbage</option><option>Construction waste</option><option>Other</option></select>
+      <label for="description">Description <span class="required">*</span></label>
+      <textarea id="description" name="description" rows="4" required minlength="10" placeholder="Describe the location and what needs attention..."></textarea>
+      <div class="field-row"><div><label for="landmark">Nearby landmark</label><input id="landmark" name="landmark" placeholder="e.g. Near the bus stop"></div><div><label for="urgency">Priority</label><select id="urgency"><option>Normal</option><option>High</option><option>Urgent</option></select></div></div>
+      <label>Photo of the issue <span class="required">*</span></label>
+      <label class="upload-zone" for="photo"><span class="upload-icon">↑</span><strong>Click to upload or take a photo</strong><small>JPG, PNG or WEBP · Maximum 5 MB</small><input id="photo" name="photo" type="file" accept="image/png,image/jpeg,image/webp" capture="environment" required></label>
+      <div id="photo-preview" class="photo-preview hidden"><img id="preview-img" alt="Selected garbage issue preview"><button type="button" id="remove-photo" class="text-button">Remove photo</button></div>
+    </section>
+    <section class="form-card">
+      <div class="card-title"><span class="number-chip">02</span><div><h2>Where is it?</h2><p>Help the cleanup team find the exact spot.</p></div></div>
+      <label for="address">Address or location description <span class="required">*</span></label>
+      <input id="address" name="address" required placeholder="Street, area, neighbourhood">
+      <button type="button" class="button button-outline location-button" id="location-btn">◎ Use my current location</button>
+      <p id="location-status" class="helper">Location access is optional. You can enter the address manually.</p>
+      <input type="hidden" id="latitude" name="latitude"><input type="hidden" id="longitude" name="longitude">
+      <div class="map-placeholder"><span class="map-pin">●</span><strong>Location preview</strong><small id="map-label">Enter an address or use current location</small><div class="map-grid"></div></div>
+      <div class="divider"></div>
+      <div class="card-title compact"><span class="number-chip">03</span><div><h2>Your contact details</h2><p>So you can receive updates on this device.</p></div></div>
+      <label for="reporter">Your name <span class="required">*</span></label><input id="reporter" name="reporter" required placeholder="Full name">
+      <label for="email">Email address <span class="required">*</span></label><input id="email" name="email" type="email" required placeholder="you@example.com">
+      <div class="form-note">This demo saves reports in this browser only. Email notifications are not sent in the frontend prototype.</div>
+      <button class="button button-primary submit-button" type="submit">Submit report <span>↗</span></button>
+      <p class="helper">By submitting, you confirm that the information is accurate to the best of your knowledge.</p>
+    </section>
+  </form>
+</main>
+<footer class="footer"><a class="brand" href="index.html"><span class="brand-mark">CC</span><span>CleanCity<small>Community reporting</small></span></a><span>Community-led. Cleaner by design.</span><span>Frontend prototype</span></footer>
+<div id="toast" class="toast" role="status"></div><script src="app.js"></script>
+</body></html>

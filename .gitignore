@@ -1,0 +1,1 @@
+node_modules/\ndata/*.sqlite*\nuploads/*\n!uploads/.gitkeep\n
